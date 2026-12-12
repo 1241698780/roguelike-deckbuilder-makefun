@@ -1,0 +1,11 @@
+{
+  "name": "emberfall",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EMBERFALL — A Lantern-Keeper's Descent: a seeded roguelike deckbuilder through fourteen drowned floors.",
+  "scripts": {
+    "start": "node serve.ts",
+    "test": "node test/smoke.mjs"
+  }
+}
